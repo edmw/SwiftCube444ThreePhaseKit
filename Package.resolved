@@ -1,0 +1,24 @@
+{
+  "originHash" : "e38e3cdc06e8716e6bcf94b4f15adb9a7411638a10303a5c3a703dfa4e2ce11b",
+  "pins" : [
+    {
+      "identity" : "swiftcube333twophasekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://codeberg.org/edmw/SwiftCube333TwoPhaseKit.git",
+      "state" : {
+        "revision" : "969cc5bf1f1bdd14d7ef7fb869c0d6d7f7cfa3a3",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "swiftlintplugins",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
+      "state" : {
+        "revision" : "ef7d692fc6706e8f5628e26bcafaefa445c58a97",
+        "version" : "0.65.1"
+      }
+    }
+  ],
+  "version" : 3
+}
